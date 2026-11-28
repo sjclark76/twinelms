@@ -1,7 +1,8 @@
 // The Leaflet world map: The Nest's pin, one pin per guest town, the stat line and the town list.
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { counter, esc, pinSize, sortTowns, statLine, townLabel, type MapConfig, type Town } from './text';
+import '../../styles/leaflet-theme.css';
+import { counter, esc, pinSize, sortTowns, statLine, townLabel, type MapViewConfig, type Town } from './text';
 
 export interface VisitorMap {
   /** Add or update a town's pin and return it. */
@@ -12,12 +13,16 @@ export interface VisitorMap {
   show(marker: L.Marker): void;
 }
 
-export function createVisitorMap(el: HTMLElement, config: MapConfig): VisitorMap {
+/**
+ * preview: the small map on the home page. It can't be panned, zoomed or focused and its pins have no popups,
+ * so it's a picture of the pins that the page links to the full map.
+ */
+export function createVisitorMap(el: HTMLElement, config: MapViewConfig, { preview = false } = {}): VisitorMap {
   const s = config.strings;
   const count = counter(config.locale);
-  const statEl = document.querySelector<HTMLElement>('[data-stat]')!;
-  const listWrap = document.querySelector<HTMLDetailsElement>('[data-town-list]')!;
-  const listEl = document.querySelector<HTMLUListElement>('[data-towns]')!;
+  const statEl = document.querySelector<HTMLElement>('[data-stat]');
+  const listWrap = document.querySelector<HTMLDetailsElement>('[data-town-list]');
+  const listEl = document.querySelector<HTMLUListElement>('[data-towns]');
 
   // One copy of the world, never repeated: it can't be panned past its edges or zoomed out beyond filling the width.
   const WORLD = L.latLngBounds([-85, -180], [85, 180]);
@@ -34,9 +39,10 @@ export function createVisitorMap(el: HTMLElement, config: MapConfig): VisitorMap
     zoomDelta: 0.5,
     maxBounds: WORLD,
     maxBoundsViscosity: 1,
+    ...(preview && { dragging: false, touchZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false }),
   });
   // Zoom buttons on the right, clear of the stat pill.
-  L.control.zoom({ position: 'topright' }).addTo(map);
+  if (!preview) L.control.zoom({ position: 'topright' }).addTo(map);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 10,
     noWrap: true,
@@ -65,9 +71,9 @@ export function createVisitorMap(el: HTMLElement, config: MapConfig): VisitorMap
   };
 
   const homeLatLng = L.latLng(config.home.lat, config.home.lng);
-  L.marker(homeLatLng, { icon: icon(true), title: config.home.label, alt: config.home.label, zIndexOffset: 1000 })
-    .bindPopup(`<b>The Nest at Twin Elms</b>${esc(config.home.place)}`)
-    .addTo(map);
+  const home = L.marker(homeLatLng, { icon: icon(true), title: config.home.label, alt: config.home.label, zIndexOffset: 1000, interactive: !preview, keyboard: !preview });
+  if (!preview) home.bindPopup(`<b>The Nest at Twin Elms</b>${esc(config.home.place)}`);
+  home.addTo(map);
 
   const towns = new Map<string, { town: Town; marker: L.Marker }>();
   const keyOf = (t: Town) => `${t.lat},${t.lng}`;
@@ -80,21 +86,22 @@ export function createVisitorMap(el: HTMLElement, config: MapConfig): VisitorMap
       existing.town = town;
       existing.marker.setIcon(icon(false, town.visits));
       existing.marker.setZIndexOffset(-town.visits);
-      existing.marker.setPopupContent(text);
+      existing.marker.getPopup()?.setContent(text);
       existing.marker.getElement()?.setAttribute('title', title);
       return existing.marker;
     }
     // Busier (bigger) pins sit underneath, so small pins nearby stay visible and tappable.
-    const marker = L.marker([town.lat, town.lng], { icon: icon(false, town.visits), title, alt: title, zIndexOffset: -town.visits })
-      .bindPopup(text)
-      .addTo(map);
+    const marker = L.marker([town.lat, town.lng], { icon: icon(false, town.visits), title, alt: title, zIndexOffset: -town.visits, interactive: !preview, keyboard: !preview });
+    if (!preview) marker.bindPopup(text);
+    marker.addTo(map);
     towns.set(keyOf(town), { town, marker });
     return marker;
   }
 
   function render() {
     const all = [...towns.values()].map((v) => v.town);
-    statEl.textContent = statLine(all, s, count);
+    if (statEl) statEl.textContent = statLine(all, s, count);
+    if (!listWrap || !listEl) return;
     listWrap.hidden = all.length === 0;
     listEl.replaceChildren(
       ...sortTowns(all).map((t) => {
@@ -111,7 +118,7 @@ export function createVisitorMap(el: HTMLElement, config: MapConfig): VisitorMap
   function fit() {
     updateMinZoom();
     const points = [homeLatLng, ...[...towns.values()].map((v) => L.latLng(v.town.lat, v.town.lng))];
-    if (points.length > 1) map.fitBounds(L.latLngBounds(points), { padding: [40, 40], maxZoom: 4 });
+    if (points.length > 1) map.fitBounds(L.latLngBounds(points), { padding: preview ? [24, 24] : [40, 40], maxZoom: preview ? 3 : 4 });
     else map.setView([10, 60], worldZoom());
   }
 
@@ -130,7 +137,8 @@ export function createVisitorMap(el: HTMLElement, config: MapConfig): VisitorMap
       const data: { towns: Town[] } = await res.json();
       data.towns.forEach(upsert);
     } catch {
-      document.querySelector<HTMLElement>('[data-load-error]')!.hidden = false;
+      const notice = document.querySelector<HTMLElement>('[data-load-error]');
+      if (notice) notice.hidden = false;
     }
     render();
     fit();

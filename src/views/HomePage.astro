@@ -13,6 +13,8 @@ import { address, airbnbUrl, hosts, postalAddress } from '../data/contact';
 import { SITE_URL } from '../data/site';
 import Icon from '../components/Icon.astro';
 import { LOCALES, localePath, type Locale } from '../i18n/config';
+import { nestLocation } from '../data/home';
+import type { MapViewConfig } from '../scripts/map/text';
 
 interface Props {
   locale: Locale;
@@ -20,7 +22,15 @@ interface Props {
 const { locale } = Astro.props;
 const strings = useStrings(locale);
 const t = strings.home;
+const m = strings.map;
 const HUNTAWAY_VIDEO_URL = 'https://www.youtube.com/watch?v=V_7-Izhek3k';
+const mapUrl = localePath(locale, '/map/');
+// The small map in the "Where's home for you?" card reuses the map page's pins and stat line.
+const mapConfig: MapViewConfig = {
+  locale: LOCALES[locale].htmlLang,
+  home: { ...nestLocation, label: m.legendHome, place: strings.wordmarkSub },
+  strings: { stat: m.stat, statEmpty: m.statEmpty, towns: m.towns, countries: m.countries, visits: m.visits },
+};
 
 // Tells search engines this is a place to stay. Only facts already on the page: no prices, ratings or availability.
 const site = new URL(SITE_URL);
@@ -137,9 +147,16 @@ const schema = {
           <h2 class="heading-1">{t.mapInvite.heading}</h2>
           <p>{t.mapInvite.body}</p>
         </div>
-        <a class="nest-btn nest-btn-warm" href={localePath(locale, '/map/')}>{t.mapInvite.cta}</a>
+        <a class="nest-btn nest-btn-warm" href={mapUrl}>{t.mapInvite.cta}</a>
+        <div class="mini">
+          <div class="nest-map mini-map" id="home-map" role="region" aria-label={m.mapLabel}></div>
+          <span class="nest-map-stat mini-stat" data-stat></span>
+          {/* Tapping the picture opens the full map; keyboard and screen-reader users have the button above. */}
+          <a class="mini-cover" href={mapUrl} tabindex="-1" aria-hidden="true"></a>
+        </div>
       </div>
     </section>
+    <script type="application/json" id="home-map-config" set:html={JSON.stringify(mapConfig)} />
   </main>
 </BaseLayout>
 
@@ -333,4 +350,34 @@ const schema = {
   .invite-text p {
     margin: 0;
   }
+  .mini {
+    position: relative;
+    flex: 1 1 100%;
+  }
+  .mini-map {
+    /* Tall enough that the pins from Europe down to New Zealand fit at the widest zoom-out. */
+    aspect-ratio: 5 / 2;
+    min-height: 200px;
+    z-index: 0;
+  }
+  .mini-stat {
+    z-index: 500;
+    pointer-events: none;
+    max-width: calc(100% - 24px);
+  }
+  .mini-stat:empty {
+    display: none;
+  }
+  /* Covers the map (so a tap opens the map page) but not the OpenStreetMap credit, which stays a link. */
+  .mini-cover {
+    position: absolute;
+    inset: 0 0 24px 0;
+    z-index: 600;
+    border-radius: var(--radius-md);
+  }
 </style>
+
+<script>
+  // Loads the small visitor map (and Leaflet) only when it's about to scroll into view.
+  import '../scripts/map/home-preview';
+</script>
