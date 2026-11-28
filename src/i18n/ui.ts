@@ -8,13 +8,14 @@ import { fr } from './fr';
 import { es } from './es';
 import { nl } from './nl';
 import { it } from './it';
+import { id } from './id';
 
 export type Strings = typeof en;
 export type PartialStrings = DeepPartial<Strings>;
 
 type DeepPartial<T> = { [K in keyof T]?: T[K] extends Record<string, unknown> ? DeepPartial<T[K]> : T[K] };
 
-const translations: Record<Locale, PartialStrings> = { en, zh, de, ja, ko, fr, es, nl, it };
+const translations: Record<Locale, PartialStrings> = { en, zh, de, ja, ko, fr, es, nl, it, id };
 
 function merge<T>(base: T, over: DeepPartial<T> | undefined): T {
   if (!over) return base;

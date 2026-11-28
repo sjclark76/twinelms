@@ -13,9 +13,10 @@ import { fr } from '../src/i18n/fr';
 import { es } from '../src/i18n/es';
 import { nl } from '../src/i18n/nl';
 import { it } from '../src/i18n/it';
+import { id } from '../src/i18n/id';
 
 const STATUS_FILE = 'src/i18n/status.json';
-const translations: Record<string, unknown> = { zh, de, ja, ko, fr, es, nl, it };
+const translations: Record<string, unknown> = { zh, de, ja, ko, fr, es, nl, it, id };
 
 type Flat = Record<string, string>;
 function flatten(value: unknown, prefix = '', out: Flat = {}): Flat {
