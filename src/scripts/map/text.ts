@@ -9,6 +9,13 @@ export interface MapStrings {
   submit: string; submitting: string; success: string; errors: Record<string, string>;
 }
 
+/** What the map itself needs: the full map page and the small map on the home page. */
+export interface MapViewConfig {
+  locale: string;
+  home: { lat: number; lng: number; label: string; place: string };
+  strings: Pick<MapStrings, 'stat' | 'statEmpty' | 'towns' | 'countries' | 'visits'>;
+}
+
 /** Everything the page passes to its script, as JSON in #map-config. */
 export interface MapConfig {
   locale: string;
@@ -31,7 +38,7 @@ export function counter(locale: string) {
 }
 
 /** The line over the map: "Guests from 8 towns in 7 countries", or the empty-map invitation. */
-export function statLine(towns: Town[], s: MapStrings, count: ReturnType<typeof counter>): string {
+export function statLine(towns: Town[], s: Pick<MapStrings, 'stat' | 'statEmpty' | 'towns' | 'countries'>, count: ReturnType<typeof counter>): string {
   if (!towns.length) return s.statEmpty;
   const countries = new Set(towns.map((t) => t.countryCode)).size;
   return s.stat.replace('{towns}', count(s.towns, towns.length)).replace('{countries}', count(s.countries, countries));
