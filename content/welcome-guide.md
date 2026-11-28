@@ -47,7 +47,11 @@ Let us know if you would like some flexibility – we’ll do our best to help.
 **Network**: The Quack House Guest
 **Password**: [kept off the website: it is on the printed card in the room]
 
-**Please no smoking inside **
+**Tap water**
+
+Our tap water is safe to drink and tastes delicious, so there’s no need to buy bottled water.
+
+**Please no smoking or vaping inside**
 
 **Rubbish ****&**** Recycling**
 
@@ -105,6 +109,14 @@ What goes in each bin [added from the QLDC kerbside guide; hosts to confirm]:
 - **Pharmacy**: Wānaka Pharmacy, Aspiring Pharmacy (both on Helwick Street)
 
 - **ATM****: **New World Three Parks, Helwick Street, Ardmore Street
+
+**Clothesline**
+
+There’s a retractable clothesline (a Hills Cordomatic) at the front of the property for you to use, and pegs are provided. Pull the lines out and hook them on the bracket opposite; unhook them and they wind back in.
+
+**The BBQ**
+
+Our gas BBQ (a Gasmate Odyssey 1) is next to the front entrance. Tongs, a spatula and a cleaning brush are provided. Please don't worry about cleaning it: we take care of that. The website has a guide on how to light it and what to cook.
 
 **In Case of Emergency**
 
