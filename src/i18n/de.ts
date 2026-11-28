@@ -48,7 +48,7 @@ export const de: PartialStrings = {
         photoAlt: 'Dexter, ein braun-schwarzer Hund, am Ufer des Lake Hāwea.',
         body: 'Dexter wurde auf einer Rinder- und Schaffarm in der Wairarapa geboren und ist heute ein heiß geliebtes Mitglied unserer Familie. Er liebt es, Menschen kennenzulernen, und spielt den ganzen Tag. Wenn Sie lieber keinem Hund begegnen möchten, sagen Sie uns Bescheid, dann bleibt er so lange woanders.',
         breed: 'Falls Sie noch nie einen Huntaway getroffen haben: Das ist Neuseelands eigener Hofhund, oft hinten auf einem Quad über raues Farmland unterwegs. Huntaways wurden gezüchtet, um Schafe und Rinder mit einem lauten, tiefen Bellen zu treiben. Bellen gehört also einfach zu Dexter, besonders wenn er aufgeregt ist. Huntaways gelten als freundlich und klug.',
-        video: 'Auf YouTube: „The Huntaway“, ein Video über die Rasse',
+        video: 'Huntaway-Video ansehen',
       },
       chickens: {
         name: 'Die Hühner',

@@ -54,7 +54,7 @@ export const en = {
         photoAlt: 'Dexter, a brown and black dog, on the shore of Lake Hāwea.',
         body: 'Dexter was born on a beef and sheep farm in the Wairarapa, and now he’s a much-loved part of our family. He loves to meet people and will play all day. If you’d rather not meet a dog, let us know and we’ll put him away.',
         breed: 'If you haven’t met a Huntaway before: they’re New Zealand’s own farm dog, often seen riding on the back of quad bikes across rugged farmland. They were bred to move sheep and cattle with a big, deep bark, so barking is simply part of who Dexter is, especially when he’s excited. Huntaways are known for being friendly and smart.',
-        video: 'Watch “The Huntaway”, a video about the breed, on YouTube',
+        video: 'Watch the Huntaway video',
       },
       chickens: {
         name: 'The chickens',

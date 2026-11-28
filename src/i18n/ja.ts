@@ -48,7 +48,7 @@ export const ja: PartialStrings = {
         photoAlt: 'Lake Hāwea の岸辺にいる、茶色と黒の犬のデクスター。',
         body: 'Dexter は Wairarapa の肉牛と羊の牧場で生まれ、今では私たちの家族の大切な一員です。人が大好きで、一日中遊びます。犬が苦手な方はお知らせください。別の場所に入れておきます。',
         breed: 'Huntaway を初めて見る方へ：ニュージーランド生まれの牧羊犬で、四輪バギーの後ろに乗って険しい牧場を駆け回る姿がよく見られます。大きく低い声で吠えて羊や牛を動かすために改良された犬種なので、吠えるのは Dexter の生まれ持った性格です。特に興奮したときによく吠えます。Huntaway は人懐っこく、賢いことで知られています。',
-        video: 'YouTube で「The Huntaway」を見る（この犬種についての動画）',
+        video: 'Huntaway の動画を見る',
       },
       chickens: {
         name: 'ニワトリたち',

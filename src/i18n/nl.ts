@@ -48,7 +48,7 @@ export const nl: PartialStrings = {
         photoAlt: 'Dexter, een bruinzwarte hond, aan de oever van Lake Hāwea.',
         body: 'Dexter is geboren op een runder- en schapenboerderij in de Wairarapa en is nu een geliefd lid van ons gezin. Hij vindt het heerlijk om mensen te ontmoeten en speelt de hele dag. Wil je liever geen hond tegenkomen? Laat het ons weten, dan zetten we hem even weg.',
         breed: 'Nog nooit een Huntaway ontmoet? Het is Nieuw-Zeelands eigen boerderijhond, vaak te zien achter op een quad over ruig boerenland. Huntaways zijn gefokt om schapen en koeien te drijven met een luide, diepe blaf, dus blaffen hoort gewoon bij Dexter, vooral als hij opgewonden is. Huntaways staan bekend als vriendelijk en slim.',
-        video: 'Bekijk ‘The Huntaway’, een video over het ras, op YouTube',
+        video: 'Bekijk de Huntaway-video',
       },
       chickens: {
         name: 'De kippen',

@@ -48,7 +48,7 @@ export const es: PartialStrings = {
         photoAlt: 'Dexter, un perro marrón y negro, en la orilla del Lake Hāwea.',
         body: 'Dexter nació en una granja de vacas y ovejas en la Wairarapa y hoy es un miembro muy querido de nuestra familia. Le encanta conocer gente y jugará todo el día. Si prefiere no encontrarse con un perro, díganoslo y lo mantendremos aparte.',
         breed: 'Si nunca ha conocido a un Huntaway: es el perro de granja propio de Nueva Zelanda, que suele ir montado en la parte trasera de los quads por el terreno agreste de las granjas. Se crió para mover ovejas y vacas con un ladrido fuerte y grave, así que ladrar forma parte de la naturaleza de Dexter, sobre todo cuando se emociona. Los Huntaways tienen fama de ser simpáticos e inteligentes.',
-        video: 'Ver «The Huntaway», un vídeo sobre la raza, en YouTube',
+        video: 'Ver el vídeo del Huntaway',
       },
       chickens: {
         name: 'Las gallinas',
