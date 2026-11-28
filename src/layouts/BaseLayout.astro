@@ -39,7 +39,7 @@ const alternates = !notFound && ENABLED_LOCALES.length > 1 && Astro.site
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const ogImage = Astro.site ? new URL('/og-image.jpg', Astro.site).href : undefined;
 const ogLocales: Record<Locale, string> = {
-  en: 'en_NZ', zh: 'zh_CN', de: 'de_DE', ja: 'ja_JP', ko: 'ko_KR', fr: 'fr_FR', es: 'es_ES', nl: 'nl_NL', it: 'it_IT',
+  en: 'en_NZ', zh: 'zh_CN', de: 'de_DE', ja: 'ja_JP', ko: 'ko_KR', fr: 'fr_FR', es: 'es_ES', nl: 'nl_NL', it: 'it_IT', id: 'id_ID',
 };
 const ogLocale = ogLocales[locale];
 
