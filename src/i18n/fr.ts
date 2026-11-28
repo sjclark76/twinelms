@@ -48,7 +48,7 @@ export const fr: PartialStrings = {
         photoAlt: 'Dexter, un chien brun et noir, sur la rive du Lake Hāwea.',
         body: 'Dexter est né dans un élevage de bovins et de moutons de la Wairarapa, et il est aujourd’hui un membre très aimé de notre famille. Il adore rencontrer du monde et peut jouer toute la journée. Si vous préférez ne pas croiser de chien, dites-le-nous et nous le garderons à l’écart.',
         breed: 'Si vous n’avez jamais rencontré de Huntaway : c’est le chien de ferme propre à la Nouvelle-Zélande, souvent perché à l’arrière d’un quad à travers les terres agricoles accidentées. Il a été sélectionné pour mener moutons et bovins grâce à un aboiement puissant et grave : aboyer fait donc simplement partie de la nature de Dexter, surtout quand il est excité. Les Huntaways sont réputés amicaux et intelligents.',
-        video: 'Regarder « The Huntaway », une vidéo sur la race, sur YouTube',
+        video: 'Voir la vidéo sur le Huntaway',
       },
       chickens: {
         name: 'Les poules',
