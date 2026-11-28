@@ -18,7 +18,9 @@ interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
-const t = useStrings(locale).home;
+const strings = useStrings(locale);
+const t = strings.home;
+const HUNTAWAY_VIDEO_URL = 'https://www.youtube.com/watch?v=V_7-Izhek3k';
 
 // Tells search engines this is a place to stay. Only facts already on the page: no prices, ratings or availability.
 const site = new URL(SITE_URL);
@@ -116,7 +118,14 @@ const schema = {
         sizes="(min-width: 800px) 720px, 100vw"
       />
       <div class="animals-grid">
-        <AnimalCard {...t.animals.dexter} initial="D" photo={dexterFace} />
+        <AnimalCard
+          {...t.animals.dexter}
+          class="wide"
+          more={t.animals.dexter.breed}
+          link={{ href: HUNTAWAY_VIDEO_URL, label: t.animals.dexter.video, newTab: strings.guide.links.newTab }}
+          initial="D"
+          photo={dexterFace}
+        />
         <AnimalCard {...t.animals.chickens} initial="C" photo={chickensFace} />
         <AnimalCard {...t.animals.ducks} initial="D" />
       </div>
@@ -292,8 +301,17 @@ const schema = {
   }
   .animals-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    grid-template-columns: 1fr;
     gap: var(--space-4);
+  }
+  @media (min-width: 700px) {
+    .animals-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  /* Dexter's card has the most to say, so it spans the row above the others. */
+  .animals-grid > :global(.wide) {
+    grid-column: 1 / -1;
   }
   .invite {
     background: var(--lake-tint);
