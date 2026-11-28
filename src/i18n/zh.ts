@@ -46,7 +46,9 @@ export const zh: PartialStrings = {
         name: 'Dexter',
         kind: '新西兰 Huntaway 牧羊犬',
         photoAlt: 'Lake Hāwea 岸边的棕黑色小狗德克斯特。',
-        body: 'Dexter 喜欢结识新朋友，能玩上一整天，兴奋起来还会“话很多”。如果您不想和狗见面，请告诉我们，我们会把它安置在别处。',
+        body: 'Dexter 出生在 Wairarapa 的一个肉牛和绵羊农场，如今是我们家深受宠爱的一员。它喜欢结识新朋友，能玩上一整天。如果您不想和狗见面，请告诉我们，我们会把它安置在别处。',
+        breed: '如果您之前没见过 Huntaway：这是新西兰本土的牧场犬，常常坐在四轮摩托车后座上穿行于崎岖的农场。它们天生用响亮低沉的叫声驱赶羊群和牛群，所以吠叫就是 Dexter 的天性，兴奋时尤其如此。Huntaway 以友善和聪明著称。',
+        video: '在 YouTube 上观看《The Huntaway》，一部关于这个犬种的视频',
       },
       chickens: {
         name: '我们的母鸡',

@@ -46,7 +46,9 @@ export const it: PartialStrings = {
         name: 'Dexter',
         kind: 'Huntaway neozelandese',
         photoAlt: 'Dexter, un cane marrone e nero, sulla riva di Lake Hāwea.',
-        body: 'Dexter adora conoscere le persone e giocherebbe tutto il giorno, e quando è emozionato diventa molto chiacchierone. Se preferite non incontrare un cane, ditecelo e lo terremo al sicuro in un altro posto.',
+        body: 'Dexter è nato in un allevamento di bovini e pecore nella Wairarapa e oggi è un membro amatissimo della nostra famiglia. Adora conoscere le persone e giocherebbe tutto il giorno. Se preferite non incontrare un cane, ditecelo e lo terremo al sicuro in un altro posto.',
+        breed: 'Se non avete mai incontrato un Huntaway: è il cane da fattoria tutto neozelandese, che si vede spesso in sella sul retro dei quad attraverso le campagne più impervie. È stato selezionato per spostare pecore e bovini con un abbaio forte e profondo, quindi abbaiare fa semplicemente parte della natura di Dexter, soprattutto quando è emozionato. Gli Huntaway sono noti per essere socievoli e intelligenti.',
+        video: 'Guarda “The Huntaway”, un video sulla razza, su YouTube',
       },
       chickens: {
         name: 'Le galline',

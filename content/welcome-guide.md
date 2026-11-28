@@ -16,7 +16,9 @@ We are Jo and Stuart, and we moved to Lake Hāwea with our children Jessiah and 
 
 **Dexter the dog**
 
-Dexter is a New Zealand Huntaway – a quintessential New Zealand farm dog commonly found riding on the back of quad bikes across rugged farmland. Huntaway’s were bred for moving sheep and cows by using their big loud bark and are known for being very friendly and smart. Dexter is afraid of stock animals and loud machinery so became a much loved part of our family.  He loves to meet people, and will play all day – and can become ‘talkative’ when excited. Please let us know if you do not like dogs and we will ensure that he is put away.
+Dexter was born on a beef and sheep farm in the Wairarapa. He is a New Zealand Huntaway – a quintessential New Zealand farm dog commonly found riding on the back of quad bikes across rugged farmland. Huntaway’s were bred for moving sheep and cows by using their big loud bark and are known for being very friendly and smart. He is now a much loved part of our family.  He loves to meet people, and will play all day – and can become ‘talkative’ when excited. Please let us know if you do not like dogs and we will ensure that he is put away.
+
+If you haven’t met a Huntaway before, this video about the breed is well worth a watch: https://www.youtube.com/watch?v=V_7-Izhek3k
 
 **The chickens**
 

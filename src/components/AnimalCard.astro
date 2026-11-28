@@ -9,11 +9,15 @@ interface Props {
   initial: string;
   photo?: ImageMetadata;
   photoAlt?: string;
+  // Optional second paragraph and an outside link (opens in a new tab).
+  more?: string;
+  link?: { href: string; label: string; newTab: string };
+  class?: string;
 }
-const { name, kind, body, initial, photo, photoAlt } = Astro.props;
+const { name, kind, body, initial, photo, photoAlt, more, link, class: className } = Astro.props;
 ---
 
-<article class="nest-card nest-animal">
+<article class:list={['nest-card nest-animal', className]}>
   {
     photo && photoAlt ? (
       <div class="nest-animal-face">
@@ -27,6 +31,15 @@ const { name, kind, body, initial, photo, photoAlt } = Astro.props;
     <h3>{name}</h3>
     <p class="nest-kind">{kind}</p>
     <p>{body}</p>
+    {more && <p class="more">{more}</p>}
+    {
+      link && (
+        <a class="link" href={link.href} target="_blank" rel="noopener">
+          {link.label}
+          <span class="nest-sr-only"> {link.newTab}</span>
+        </a>
+      )
+    }
   </div>
 </article>
 
@@ -34,5 +47,25 @@ const { name, kind, body, initial, photo, photoAlt } = Astro.props;
   .nest-animal {
     max-width: none;
     padding: 20px;
+  }
+  /* Keep long cards readable when they span the full width. */
+  .nest-animal p {
+    max-width: 68ch;
+  }
+  .more {
+    margin-top: var(--space-2);
+  }
+  .link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--lake);
+    font-weight: 600;
+    text-underline-offset: 3px;
+  }
+  .link:focus-visible {
+    outline: 3px solid var(--lake);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
   }
 </style>
