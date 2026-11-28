@@ -56,14 +56,14 @@ export const en = {
       },
       chickens: {
         name: 'The chickens',
-        kind: 'Duchess, Zelda, Thelma and Louise',
+        kind: 'Duchess, Zelda, Thelma, Louise, Poppy and Lucky',
         photoAlt: 'Two of the chickens: a fluffy white one and a black and gold one, in front of the coop.',
-        body: 'Our four chickens roam free across the property. They’re used to people and will try to come inside if you leave the door open!',
+        body: 'Our six chickens roam free across the property. They’re used to people and will try to come inside if you leave the door open!',
       },
       ducks: {
-        name: 'Daphne and Elliot',
-        kind: 'Welsh Harlequin ducks',
-        body: 'Our two ducks, Daphne and Elliot, complete the family.',
+        name: 'The ducks',
+        kind: 'Daphne, Sonjon and Sanjeeta',
+        body: 'Our three ducks complete the family. Daphne is a Welsh Harlequin, and Sonjon and Sanjeeta are Indian Runners.',
       },
     },
     mapInvite: {

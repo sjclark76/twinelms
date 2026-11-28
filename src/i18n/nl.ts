@@ -50,14 +50,14 @@ export const nl: PartialStrings = {
       },
       chickens: {
         name: 'De kippen',
-        kind: 'Duchess, Zelda, Thelma en Louise',
+        kind: 'Duchess, Zelda, Thelma, Louise, Poppy en Lucky',
         photoAlt: 'Twee van de kippen: een pluizige witte en een zwart met gouden, voor het kippenhok.',
-        body: 'Onze vier kippen lopen vrij over het terrein. Ze zijn aan mensen gewend en proberen naar binnen te komen als de deur openstaat!',
+        body: 'Onze zes kippen lopen vrij over het terrein. Ze zijn aan mensen gewend en proberen naar binnen te komen als de deur openstaat!',
       },
       ducks: {
-        name: 'Daphne en Elliot',
-        kind: 'Welsh Harlequin-eenden',
-        body: 'Onze twee eenden, Daphne en Elliot, maken het gezin compleet.',
+        name: 'De eenden',
+        kind: 'Daphne, Sonjon en Sanjeeta',
+        body: 'Onze drie eenden maken het gezin compleet. Daphne is een Welsh Harlequin-eend, en Sonjon en Sanjeeta zijn Indische loopeenden.',
       },
     },
     mapInvite: {

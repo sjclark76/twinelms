@@ -20,11 +20,11 @@ Dexter is a New Zealand Huntaway – a quintessential New Zealand farm dog commo
 
 **The chickens**
 
-We have 4 chickens (Duchess, Zelda, Thelma and Louise) who are free range across the property. They are used to people and will try to come inside if you leave the door open! 
+We have 6 chickens (Duchess, Zelda, Thelma, Louise, Poppy and Lucky) who are free range across the property. They are used to people and will try to come inside if you leave the door open! 
 
 **The Ducks**
 
-The Ducks are called Daphne and Elliot, and they are Welsh Harlequins.  
+We have 3 ducks: Daphne, Sonjon and Sanjeeta. Daphne is a Welsh Harlequin, and Sonjon and Sanjeeta are Indian Runners.  
 
 **The Property**
 

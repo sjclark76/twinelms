@@ -7,7 +7,7 @@ This is a first, deliberately small system built from the welcome guide alone (n
 ## Content fundamentals
 
 - **Voice:** first person plural, like a host talking at the kitchen bench. "We love sharing our slice of paradise", not "Guests are invited to…".
-- **Names, always:** the animals are Dexter, Duchess, Zelda, Thelma, Louise, Daphne and Elliot. Use them; they are the brand.
+- **Names, always:** the animals are Dexter; the chickens Duchess, Zelda, Thelma, Louise, Poppy and Lucky; and the ducks Daphne, Sonjon and Sanjeeta. Use them; they are the brand.
 - **New Zealand English:** colour, centre, "take out", "café". Phone numbers in +64 format.
 - **Practical first:** addresses, hours and phone numbers sit directly under a place's name in `small` / `slate`.
 - **Multilingual:** every string is written to translate cleanly: short sentences, no puns that depend on English, no text baked into images. Place names (Lake Hawea, Roy's Peak) stay untranslated.

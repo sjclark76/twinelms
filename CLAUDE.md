@@ -32,7 +32,7 @@ The guest website for The Nest at Twin Elms, Jo and Stuart's family-run Airbnb a
 
 ## Pages
 
-1. **Home** (`/`): welcome hero with photo, quick-info cards (check-in after 3:00pm, check-out by 11:00am, address, hosts' phone numbers), About us, Meet the family (Dexter, the chickens, Daphne and Elliot), "Where's home for you?" invitation to the map, footer.
+1. **Home** (`/`): welcome hero with photo, quick-info cards (check-in after 3:00pm, check-out by 11:00am, address, hosts' phone numbers), About us, Meet the family (Dexter, the chickens, the ducks), "Where's home for you?" invitation to the map, footer.
 2. **Guest guide** (`/guide/`): jump links, house essentials and "Before you leave", local highlights, where to eat (Hawea, Wanaka), shops and essentials, hikes, mountain biking, ski fields, emergency info.
 3. **Visitor map** (`/map/`): world map with guest pins, a stat line, the "Where's home?" form and a short privacy explanation.
 4. **Gallery** (`/gallery/`): filter chips and a photo grid with captions; tap to open a lightbox.
