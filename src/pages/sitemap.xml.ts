@@ -3,7 +3,7 @@ import { SITE_URL } from '../data/site';
 import { ENABLED_LOCALES, LOCALES, localePath } from '../i18n/config';
 
 // Every public page in every enabled language, each listing its translations. Not-found and style-guide pages are left out.
-const pages = ['/', '/guide/', '/map/', '/gallery/'];
+const pages = ['/', '/guide/', '/map/', '/gallery/', '/bbq/'];
 
 export const GET: APIRoute = ({ site }) => {
   const base = site ?? new URL(SITE_URL);

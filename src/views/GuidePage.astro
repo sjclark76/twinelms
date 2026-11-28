@@ -4,7 +4,7 @@ import GuideSection from '../components/GuideSection.astro';
 import PlaceCard from '../components/PlaceCard.astro';
 import Icon from '../components/Icon.astro';
 import { useStrings } from '../i18n/ui';
-import type { Locale } from '../i18n/config';
+import { localePath, type Locale } from '../i18n/config';
 import { hosts, medicalCentre } from '../data/contact';
 import {
   highlights, eateriesHawea, eateriesWanaka, hikesHawea, hikesWanaka, bikeCrossCountry, bikeEnduro, skiFields,
@@ -57,7 +57,16 @@ const metaFor = (p: Place, text: PlaceText) => [...(p.address ? [p.address] : []
                 <span>{t.house.wifiSub}</span>
               </div>
             </li>
+            <li><Icon name="drop" /><div><b>{t.house.water}</b><span>{t.house.waterSub}</span></div></li>
             <li><Icon name="help" /><div><b>{t.house.extras}</b><span>{t.house.extrasSub}</span></div></li>
+            <li>
+              <Icon name="flame" />
+              <div>
+                <b>{t.house.bbq}</b>
+                <span>{t.house.bbqSub} <a href={localePath(locale, '/bbq/')}>{t.house.bbqLink}</a></span>
+              </div>
+            </li>
+            <li><Icon name="shirt" /><div><b>{t.house.clothesline}</b><span>{t.house.clotheslineSub}</span></div></li>
             <li><Icon name="smoke" /><div><b>{t.house.smoking}</b></div></li>
             <li><Icon name="bin" /><div><b>{t.house.bins}</b><span>{t.house.binsSub}</span></div></li>
           </ul>
