@@ -50,14 +50,14 @@ export const de: PartialStrings = {
       },
       chickens: {
         name: 'Die Hühner',
-        kind: 'Duchess, Zelda, Thelma und Louise',
+        kind: 'Duchess, Zelda, Thelma, Louise, Poppy und Lucky',
         photoAlt: 'Zwei unserer Hühner: ein flauschiges weißes und ein schwarz-goldenes, vor dem Hühnerstall.',
-        body: 'Unsere vier Hühner laufen frei auf dem Grundstück herum. Sie sind an Menschen gewöhnt und versuchen, ins Haus zu kommen, wenn die Tür offen steht!',
+        body: 'Unsere sechs Hühner laufen frei auf dem Grundstück herum. Sie sind an Menschen gewöhnt und versuchen, ins Haus zu kommen, wenn die Tür offen steht!',
       },
       ducks: {
-        name: 'Daphne und Elliot',
-        kind: 'Welsh-Harlequin-Enten',
-        body: 'Unsere beiden Enten Daphne und Elliot machen die Familie komplett.',
+        name: 'Die Enten',
+        kind: 'Daphne, Sonjon und Sanjeeta',
+        body: 'Unsere drei Enten machen die Familie komplett. Daphne ist eine Welsh-Harlequin-Ente, Sonjon und Sanjeeta sind Indische Laufenten.',
       },
     },
     mapInvite: {

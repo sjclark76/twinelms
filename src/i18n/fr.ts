@@ -50,14 +50,14 @@ export const fr: PartialStrings = {
       },
       chickens: {
         name: 'Les poules',
-        kind: 'Duchess, Zelda, Thelma et Louise',
+        kind: 'Duchess, Zelda, Thelma, Louise, Poppy et Lucky',
         photoAlt: 'Deux de nos poules : une blanche et duveteuse et une noire et dorée, devant le poulailler.',
-        body: 'Nos quatre poules se promènent librement dans la propriété. Elles sont habituées aux gens et essaieront d’entrer si vous laissez la porte ouverte !',
+        body: 'Nos six poules se promènent librement dans la propriété. Elles sont habituées aux gens et essaieront d’entrer si vous laissez la porte ouverte !',
       },
       ducks: {
-        name: 'Daphne et Elliot',
-        kind: 'Canards Harlequin gallois',
-        body: 'Nos deux canards, Daphne et Elliot, complètent la famille.',
+        name: 'Les canards',
+        kind: 'Daphne, Sonjon et Sanjeeta',
+        body: 'Nos trois canards complètent la famille. Daphne est une cane Harlequin galloise, et Sonjon et Sanjeeta sont des coureurs indiens.',
       },
     },
     mapInvite: {

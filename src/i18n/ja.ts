@@ -50,14 +50,14 @@ export const ja: PartialStrings = {
       },
       chickens: {
         name: 'ニワトリたち',
-        kind: 'Duchess、Zelda、Thelma、Louise',
+        kind: 'Duchess、Zelda、Thelma、Louise、Poppy、Lucky',
         photoAlt: '鶏小屋の前にいる2羽のニワトリ。ふわふわの白い子と、黒と金色の子。',
-        body: '4 羽のニワトリは敷地内を自由に歩き回っています。人に慣れていて、ドアが開いていると家の中に入ってこようとします！',
+        body: '6 羽のニワトリは敷地内を自由に歩き回っています。人に慣れていて、ドアが開いていると家の中に入ってこようとします！',
       },
       ducks: {
-        name: 'Daphne と Elliot',
-        kind: 'ウェルシュ・ハーレクイン種のアヒル',
-        body: '2 羽のアヒル、Daphne と Elliot も家族の一員です。',
+        name: 'アヒルたち',
+        kind: 'Daphne、Sonjon、Sanjeeta',
+        body: '3 羽のアヒルも家族の一員です。Daphne はウェルシュ・ハーレクイン種、Sonjon と Sanjeeta はインディアンランナー種です。',
       },
     },
     mapInvite: {

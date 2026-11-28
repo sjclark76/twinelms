@@ -50,14 +50,14 @@ export const ko: PartialStrings = {
       },
       chickens: {
         name: '닭들',
-        kind: 'Duchess, Zelda, Thelma, Louise',
+        kind: 'Duchess, Zelda, Thelma, Louise, Poppy, Lucky',
         photoAlt: '닭장 앞에 있는 닭 두 마리. 보송보송한 흰 닭과 검정과 금빛이 섞인 닭.',
-        body: '닭 네 마리는 마당을 자유롭게 돌아다녀요. 사람에게 익숙해서 문을 열어 두면 집 안으로 들어오려고 해요!',
+        body: '닭 여섯 마리는 마당을 자유롭게 돌아다녀요. 사람에게 익숙해서 문을 열어 두면 집 안으로 들어오려고 해요!',
       },
       ducks: {
-        name: 'Daphne와 Elliot',
-        kind: '웰시 할리퀸 오리',
-        body: '오리 두 마리, Daphne와 Elliot도 저희 가족이에요.',
+        name: '오리들',
+        kind: 'Daphne, Sonjon, Sanjeeta',
+        body: '오리 세 마리도 저희 가족이에요. Daphne는 웰시 할리퀸, Sonjon과 Sanjeeta는 인디언 러너 오리예요.',
       },
     },
     mapInvite: {

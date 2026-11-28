@@ -50,14 +50,14 @@ export const it: PartialStrings = {
       },
       chickens: {
         name: 'Le galline',
-        kind: 'Duchess, Zelda, Thelma e Louise',
+        kind: 'Duchess, Zelda, Thelma, Louise, Poppy e Lucky',
         photoAlt: 'Due delle galline: una bianca e soffice e una nera e dorata, davanti al pollaio.',
-        body: 'Le nostre quattro galline girano libere per la proprietà. Sono abituate alle persone e cercano di entrare in casa se lasciate la porta aperta!',
+        body: 'Le nostre sei galline girano libere per la proprietà. Sono abituate alle persone e cercano di entrare in casa se lasciate la porta aperta!',
       },
       ducks: {
-        name: 'Daphne ed Elliot',
-        kind: 'Anatre Welsh Harlequin',
-        body: 'Le nostre due anatre, Daphne ed Elliot, completano la famiglia.',
+        name: 'Le anatre',
+        kind: 'Daphne, Sonjon e Sanjeeta',
+        body: 'Le nostre tre anatre completano la famiglia. Daphne è un’anatra Welsh Harlequin, mentre Sonjon e Sanjeeta sono anatre corritrici indiane.',
       },
     },
     mapInvite: {

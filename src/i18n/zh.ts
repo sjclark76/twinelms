@@ -50,14 +50,14 @@ export const zh: PartialStrings = {
       },
       chickens: {
         name: '我们的母鸡',
-        kind: 'Duchess、Zelda、Thelma 和 Louise',
+        kind: 'Duchess、Zelda、Thelma、Louise、Poppy 和 Lucky',
         photoAlt: '鸡舍前的两只母鸡：一只毛茸茸的白色，一只黑金色。',
-        body: '我们的四只母鸡在院子里自由活动。它们习惯了有人，如果您开着门，它们会试着走进屋里！',
+        body: '我们的六只母鸡在院子里自由活动。它们习惯了有人，如果您开着门，它们会试着走进屋里！',
       },
       ducks: {
-        name: 'Daphne 和 Elliot',
-        kind: 'Welsh Harlequin 鸭',
-        body: '我们的两只鸭子 Daphne 和 Elliot，也是这个家的一员。',
+        name: '鸭子们',
+        kind: 'Daphne、Sonjon 和 Sanjeeta',
+        body: '我们的三只鸭子也是这个家的一员。Daphne 是 Welsh Harlequin 鸭，Sonjon 和 Sanjeeta 是印度跑鸭。',
       },
     },
     mapInvite: {
