@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { Image } from 'astro:assets';
+import { Picture } from 'astro:assets';
+import { PHOTO_FORMATS, PHOTO_QUALITY } from '../data/images';
 import heroPhoto from '../assets/hero-hawea.jpg';
 import houseSign from '../assets/house-sign.jpg';
 import hostsPhoto from '../assets/hosts.jpg';
@@ -9,7 +10,9 @@ import chickensFace from '../assets/chickens-face.jpg';
 import AnimalCard from '../components/AnimalCard.astro';
 import AvailabilityCalendar from '../components/AvailabilityCalendar.astro';
 import { useStrings } from '../i18n/ui';
-import { address, airbnbUrl, hosts } from '../data/contact';
+import { address, airbnbUrl, hosts, postalAddress } from '../data/contact';
+import { SITE_URL } from '../data/site';
+import Icon from '../components/Icon.astro';
 import { LOCALES, localePath, type Locale } from '../i18n/config';
 
 interface Props {
@@ -19,7 +22,7 @@ const { locale } = Astro.props;
 const t = useStrings(locale).home;
 
 // Tells search engines this is a place to stay. Only facts already on the page: no prices, ratings or availability.
-const site = Astro.site ?? new URL('https://thenest.twinelms.co.nz');
+const site = new URL(SITE_URL);
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'LodgingBusiness',
@@ -30,10 +33,10 @@ const schema = {
   inLanguage: LOCALES[locale].htmlLang,
   address: {
     '@type': 'PostalAddress',
-    streetAddress: '180 Capell Avenue',
-    addressLocality: 'Lake Hawea',
-    postalCode: '9382',
-    addressCountry: 'NZ',
+    streetAddress: postalAddress.street,
+    addressLocality: postalAddress.locality,
+    postalCode: postalAddress.postcode,
+    addressCountry: postalAddress.country,
   },
   sameAs: [airbnbUrl],
   checkinTime: '15:00',
@@ -56,21 +59,21 @@ const schema = {
         </div>
       </div>
       <div class="hero-photo">
-        <Image src={heroPhoto} alt={t.hero.photoAlt} widths={[400, 800, 1200]} sizes="(min-width: 900px) 520px, 100vw" loading="eager" />
+        <Picture formats={PHOTO_FORMATS} quality={PHOTO_QUALITY} src={heroPhoto} alt={t.hero.photoAlt} widths={[400, 800, 1200]} sizes="(min-width: 900px) 520px, 100vw" loading="eager" fetchpriority="high" />
       </div>
     </section>
 
     <section class="nest-container section stay" aria-label={t.stay.label}>
       <div class="nest-card stay-card">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+        <Icon name="clock" />
         <div><p class="stay-title">{t.stay.checkIn}</p><p class="stay-sub">{t.stay.checkOut}</p></div>
       </div>
       <div class="nest-card stay-card">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+        <Icon name="pin" />
         <div><p class="stay-title">{address[0]}</p><p class="stay-sub">{address[1]}</p></div>
       </div>
       <div class="nest-card stay-card">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"></path></svg>
+        <Icon name="phone" />
         <div class="stay-body">
           <p class="stay-title">{t.stay.questions}</p>
           <ul class="hosts">
@@ -83,7 +86,9 @@ const schema = {
 
     <section class="nest-container section about">
       <div class="about-photo">
-        <Image
+        <Picture
+          formats={PHOTO_FORMATS}
+          quality={PHOTO_QUALITY}
           src={hostsPhoto}
           alt={t.about.photoAlt}
           widths={[400, 700, 1000]}
@@ -102,7 +107,9 @@ const schema = {
         <p class="label eyebrow">{t.animals.eyebrow}</p>
         <h2 class="heading-1">{t.animals.heading}</h2>
       </div>
-      <Image
+      <Picture
+        formats={PHOTO_FORMATS}
+        quality={PHOTO_QUALITY}
         class="sign"
         src={houseSign}
         alt={t.animals.artAlt}
@@ -195,7 +202,7 @@ const schema = {
     align-items: flex-start;
     padding: 20px;
   }
-  .stay-card svg {
+  .stay-card :global(svg) {
     flex: none;
     width: 24px;
     height: 24px;
@@ -233,7 +240,15 @@ const schema = {
     justify-content: space-between;
     gap: var(--space-4);
   }
+  .hosts li + li {
+    margin-top: 4px;
+  }
+  /* Tap area 24px tall (the WCAG AA minimum) without spreading the two lines apart: the padding is
+     cancelled by a negative margin, so the lines sit as before and the two targets just touch. */
   .hosts a {
+    display: inline-block;
+    padding: 2px 0;
+    margin: -2px 0;
     color: var(--ink);
     font-weight: 600;
     text-align: right;

@@ -19,13 +19,14 @@ The guest website for The Nest at Twin Elms, Jo and Stuart's family-run Airbnb a
 - **Availability calendar:** the home page shows when The Nest is free, from the Airbnb calendar feed (iCal). `/api/availability` in the Worker fetches the feed, keeps only dates (never guest names or summaries) and caches it. The feed URL is private, so it lives only in the `AIRBNB_ICAL_URL` Worker secret (set with `npx wrangler secret put AIRBNB_ICAL_URL`; for local `wrangler dev` use `--var` or `.dev.vars`). If it isn't set or Airbnb is unreachable, the section stays hidden. Airbnb refreshes the feed every few hours, so the page tells guests to check Airbnb.
 - **Town search:** suggestions come from GeoNames data (CC BY 4.0, credited under the form) built into `public/places/` by `scripts/build-places.py`; the browser searches those static files, and the Worker confirms a picked town from the same files. Folding and bucket rules live in `src/data/places-search.ts` and must match the build script (the tests check this). Photon was tried and refuses connections from Cloudflare, so don't reintroduce it server-side.
 - **Map:** Leaflet with OpenStreetMap tiles; geocoding of typed (not picked) towns with OpenStreetMap Nominatim (server-side, cached, at most 1 request per second, with a proper User-Agent, per its usage policy). Show the "© OpenStreetMap contributors" attribution.
-- No paid services, no translation APIs, no analytics or trackers without asking.
+- **Security and caching headers:** Astro writes a Content Security Policy `<meta>` tag into every page (`security.csp` in `astro.config.mjs`), hashing the scripts and styles it bundles. Inline `is:inline` scripts aren't hashed automatically: put their text in `src/data/inline-scripts.ts` and add the hash with `Astro.csp.insertScriptHash` (BaseLayout does this). A new outside service (scripts, frames, images, fetches) must be added to the policy. Other headers (HSTS, framing, caching of `/_astro/*`) are in `public/_headers`. The CSP isn't applied in `astro dev`, so test with `npm run build` and `npx wrangler dev`.
+- No paid services, no translation APIs, no analytics or trackers without asking. The one exception, chosen by the hosts: Cloudflare Web Analytics (cookie-free page counts), which Cloudflare injects itself and the security policy allows.
 
 ## Design rules
 
 - Use only design tokens (`var(--lake)`, `var(--space-4)` …), never raw hex values in components.
 - Soft by default: pale tints (`lake-tint`, `meadow`, `oat`, `tussock`, `mist`) with `ink` text. Deep colours only for things guests act on. One deep-filled button per screen; `clay` only for "Add your home town".
-- Fonts: Fraunces 600 for display headings, Figtree 400/600 for everything else, self-hosted via `@fontsource` (bundled at build time, no Google requests). On zh/ja/ko pages also load the matching Noto Sans and Noto Serif families.
+- Fonts: Fraunces 600 for display headings, Figtree 400/600 for everything else, self-hosted via `@fontsource` (bundled at build time, no Google requests). Chinese, Japanese and Korean text uses the phone's own fonts (PingFang, Hiragino, Apple SD Gothic, Noto CJK on Android): the hosts chose this over self-hosting Noto, which added about 1 MB per page. The `lang` attribute makes the browser pick the right regional glyphs.
 - Mobile first: body text 16px minimum, tap targets 44px minimum, layouts tested at 390px wide.
 - Accessibility: WCAG AA contrast (every pairing is listed in the token usage notes), real buttons, links and labelled inputs, alt text on every image in every language, visible focus states.
 - No emoji in the UI; icons are simple 1.5px line icons in `ink` or `lake`.
@@ -65,6 +66,6 @@ Every page shares the site header (wordmark, navigation, language switcher) and 
 ## Working conventions
 
 - Work one GitHub issue at a time, on a branch, and open a pull request that references the issue.
-- Keep the build passing and check pages at 390px and 1280px before opening a PR.
+- Keep the build passing and check pages at 390px and 1280px before opening a PR. GitHub Actions (`.github/workflows/checks.yml`) runs `npm run typecheck`, `npm run i18n:check`, `npm test` and `npm run build` on every pull request. `.astro` files aren't type-checked yet: `@astrojs/check` doesn't support TypeScript 7.
 - If a design question isn't answered by the design system or mockups, ask rather than guess.
 - When the design system changes in code, update `design-system/` to match so the two never drift.
