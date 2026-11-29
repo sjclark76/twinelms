@@ -105,6 +105,8 @@ export const hikesHawea: Trail[] = [
 export const hikesWanaka: Trail[] = [
   { name: 'Millennium Track' },
   { name: 'Roy’s Peak', doc: DOC + 'wanaka-area/things-to-do/roys-peak-track/' },
+  { name: 'Mount Iron', doc: DOC + 'wanaka-area/things-to-do/mount-iron-track/' },
+  { name: 'Diamond Lake and Rocky Mountain', doc: DOC + 'diamond-lake-and-hospital-flat/things-to-do/rocky-mountain-track/' },
 ];
 export const bikeCrossCountry = [
   'Gladstone Track', 'Hāwea River Track', 'Dean’s Bank', 'Hikuwai Loop', 'Upper Clutha River Track',

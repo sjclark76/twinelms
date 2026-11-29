@@ -171,6 +171,10 @@ Safe travels and hope to welcome you again soon,
 
 - Roy’s Peak
 
+- Mount Iron
+
+- Diamond Lake and Rocky Mountain
+
 **Biking**
 
 **Mountain ****Biking**** ****(cross-country)**
