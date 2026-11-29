@@ -9,3 +9,7 @@ In the built page the stat pill sits top left and the zoom buttons top right, so
 The home page's "Where's home for you?" card shows a small preview of the same map (5:2, at least 200px tall) under its text and button. It can't be panned, zoomed or focused and its pins have no popups; tapping it opens the map page, and the card's clay button stays the one action. Leaflet loads only when the card nears the screen.
 
 Pins show popularity by size and number, never colour alone: a town's pin grows gently with its visits (1 visit is 18px, 10 or more is about 29px) and towns with 2 or more visits show the count on the pin (`nest-pin-count`). Bigger pins sit underneath smaller ones so nearby towns stay tappable.
+
+## Lake access map (guide page)
+
+The guide's "Getting to the lake" section reuses the map styling (`.nest-map`, `src/styles/leaflet-theme.css`) for a small street-level map: The Nest (clay pin), Scott's Beach (tussock pin), the beach access (a solid `lake` line) and the Esplanade (a softer `slate` line), each with a white label. Coordinates live in `src/data/lake-access.ts`; the script is `src/scripts/map/lake-access.ts` and only loads Leaflet when the map nears the screen. Three cards below the map give each way in words, with a Directions link, so the map is never the only source.

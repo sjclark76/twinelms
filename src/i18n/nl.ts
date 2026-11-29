@@ -76,7 +76,7 @@ export const nl: PartialStrings = {
     intro:
       'Alles wat je nodig hebt voor je verblijf, plus onze favoriete plekken om te eten, te ontdekken, te wandelen en te fietsen rond Hāwea en Wānaka.',
     jumpLabel: 'Op deze pagina',
-    jump: { house: 'Huis', highlights: 'Hoogtepunten', eat: 'Eten', shops: 'Winkels', hikes: 'Wandelen', biking: 'Fietsen', skiing: 'Skiën', emergency: 'Noodgeval' },
+    jump: { house: 'Huis', lake: 'Meer', highlights: 'Hoogtepunten', eat: 'Eten', shops: 'Winkels', hikes: 'Wandelen', biking: 'Fietsen', skiing: 'Skiën', emergency: 'Noodgeval' },
     links: { website: 'Website', menu: 'Menukaart', directions: 'Route', doc: 'DOC-routegegevens', newTab: '(opent in een nieuw tabblad)' },
     tags: {
       lake: 'Meer', outdoors: 'Buiten', rainyDay: 'Regendag', dinner: 'Diner', takeOut: 'Afhalen', cafe: 'Café',
@@ -118,6 +118,15 @@ export const nl: PartialStrings = {
         'het afval buiten zet als je tijd hebt',
         'nog even controleert of je niets vergeten bent',
       ],
+    },
+    lake: {
+      eyebrow: 'Het meer',
+      heading: 'Naar het meer',
+      intro: 'Er zijn twee hoofdroutes naar het meer: Scott’s Beach en de Esplanade. Onze eigen route is het dichtst bij het huis: de strandtoegang aan Lakeview Terrace.',
+      mapLabel: 'Kaart van de routes naar het meer: The Nest, de strandtoegang aan Lakeview Terrace, Scott’s Beach en de Esplanade',
+      alley: { short: 'Strandtoegang', body: 'De snelste manier om vanaf ons huis te voet naar het strand te gaan is via de strandtoegang aan Lakeview Terrace. Een kort grindpad richting het meer.' },
+      scotts: { body: 'Aan het einde van Scotts Beach Road, ten westen van de strandtoegang. Er zijn parkeerplaatsen, toiletten en een barbecue.' },
+      esplanade: { body: 'Aan Hawea Esplanade Road, ten oosten van de strandtoegang. Er zijn parkeerplaatsen, toiletten en een barbecue.' },
     },
     highlights: {
       eyebrow: 'Dingen om te doen',
@@ -166,8 +175,22 @@ export const nl: PartialStrings = {
       heading: 'Mountainbiken',
       crossCountry: 'Cross-country',
       enduro: 'Enduro en downhill',
+      places: {
+        sticky: { body: 'Mountainbikeroutes door het bos bij Wānaka.' },
+        kirimoko: { body: 'Routes op de heuvel boven Wānaka.' },
+        glendhu: { body: 'Een bikepark bij Glendhu Bay, aan de oever van Lake Wānaka.' },
+        cardronabike: { body: 'Een downhill-bikepark in Cardrona, in de zomer open.' },
+      },
     },
-    skiing: { eyebrow: 'Winter', heading: 'Skigebieden' },
+    skiing: {
+      eyebrow: 'Winter',
+      heading: 'Skigebieden',
+      places: {
+        cardrona: { body: 'Een gezellig skigebied in de Cardrona Valley, met pistes voor beginners tot experts.' },
+        treblecone: { body: 'Bekend om het steile, uitdagende terrein en het uitzicht over Lake Wānaka. Het best voor ervaren skiërs en snowboarders.' },
+        snowfarm: { body: 'Een langlaufgebied (nordisch) in de Pisa Range, aan Cardrona Valley Road.' },
+      },
+    },
     emergency: {
       eyebrow: 'Voor alle zekerheid',
       heading: 'In een noodgeval',

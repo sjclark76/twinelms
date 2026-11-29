@@ -110,4 +110,9 @@ export const bikeCrossCountry = [
   'Gladstone Track', 'Hāwea River Track', 'Dean’s Bank', 'Hikuwai Loop', 'Upper Clutha River Track',
   'Newcastle Track', 'Millennium Track',
 ];
-export const bikeEnduro = ['Sticky Forest', 'Kirimoko Trails', 'Bike Glendhu', 'Cardrona Bike Park'];
+export const bikeEnduro = [
+  { id: 'sticky', name: 'Sticky Forest' },
+  { id: 'kirimoko', name: 'Kirimoko Trails' },
+  { id: 'glendhu', name: 'Bike Glendhu' },
+  { id: 'cardronabike', name: 'Cardrona Bike Park' },
+];

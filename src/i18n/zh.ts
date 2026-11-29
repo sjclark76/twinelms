@@ -76,7 +76,7 @@ export const zh: PartialStrings = {
     intro:
       '入住所需的一切信息，以及我们在 Hāwea 和 Wānaka 一带推荐的美食、景点、徒步和骑行去处。',
     jumpLabel: '本页内容',
-    jump: { house: '房屋', highlights: '推荐', eat: '美食', shops: '购物', hikes: '徒步', biking: '骑行', skiing: '滑雪', emergency: '紧急情况' },
+    jump: { house: '房屋', lake: '湖边', highlights: '推荐', eat: '美食', shops: '购物', hikes: '徒步', biking: '骑行', skiing: '滑雪', emergency: '紧急情况' },
     links: { website: '网站', menu: '菜单', directions: '路线', doc: 'DOC 步道详情', newTab: '（在新标签页中打开）' },
     tags: {
       lake: '湖', outdoors: '户外', rainyDay: '雨天', dinner: '晚餐', takeOut: '外带', cafe: '咖啡馆',
@@ -118,6 +118,15 @@ export const zh: PartialStrings = {
         '有时间的话，请把垃圾带出去',
         '再检查一遍有没有落下个人物品',
       ],
+    },
+    lake: {
+      eyebrow: '湖',
+      heading: '如何前往湖边',
+      intro: '前往湖边主要有两条路：Scott’s Beach 和 Esplanade。我们自己走的是离房子最近的一条，即 Lakeview Terrace 的湖滩通道。',
+      mapLabel: '前往湖边的路线图：The Nest、Lakeview Terrace 湖滩通道、Scott’s Beach 和 Esplanade',
+      alley: { short: '湖滩通道', body: '从我们家步行去湖滩最快的路是 Lakeview Terrace 湖滩通道。这是一条通向湖边的短碎石小路。' },
+      scotts: { body: '在 Scotts Beach Road 的尽头，湖滩通道以西。设有停车场、洗手间和烧烤设施。' },
+      esplanade: { body: '位于 Hawea Esplanade Road，湖滩通道以东。设有停车场、洗手间和烧烤设施。' },
     },
     highlights: {
       eyebrow: '玩什么',
@@ -166,8 +175,22 @@ export const zh: PartialStrings = {
       heading: '山地自行车',
       crossCountry: '越野骑行',
       enduro: '耐力赛与速降',
+      places: {
+        sticky: { body: 'Wānaka 附近穿过森林的山地自行车道。' },
+        kirimoko: { body: 'Wānaka 上方山坡上的骑行道。' },
+        glendhu: { body: '靠近 Lake Wānaka 湖畔 Glendhu Bay 的自行车公园。' },
+        cardronabike: { body: '位于 Cardrona 的速降自行车公园，夏季开放。' },
+      },
     },
-    skiing: { eyebrow: '冬季', heading: '滑雪场' },
+    skiing: {
+      eyebrow: '冬季',
+      heading: '滑雪场',
+      places: {
+        cardrona: { body: '位于 Cardrona Valley 的亲切友好的滑雪场，有适合初学者到高手的雪道。' },
+        treblecone: { body: '以陡峭、具有挑战性的雪道和俯瞰 Lake Wānaka 的景色闻名，适合有经验的滑雪和单板爱好者。' },
+        snowfarm: { body: '位于 Pisa Range 的越野（北欧式）滑雪场，沿 Cardrona Valley Road 前往。' },
+      },
+    },
     emergency: {
       eyebrow: '以防万一',
       heading: '紧急情况',
