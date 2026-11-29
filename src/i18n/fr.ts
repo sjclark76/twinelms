@@ -76,7 +76,7 @@ export const fr: PartialStrings = {
     intro:
       'Tout ce qu’il vous faut pour votre séjour, ainsi que nos adresses préférées pour manger, explorer, randonner et faire du vélo autour de Hāwea et de Wānaka.',
     jumpLabel: 'Sur cette page',
-    jump: { house: 'La maison', highlights: 'À voir', eat: 'Manger', shops: 'Courses', hikes: 'Randonnées', biking: 'VTT', skiing: 'Ski', emergency: 'Urgences' },
+    jump: { house: 'La maison', lake: 'Lac', highlights: 'À voir', eat: 'Manger', shops: 'Courses', hikes: 'Randonnées', biking: 'VTT', skiing: 'Ski', emergency: 'Urgences' },
     links: { website: 'Site web', menu: 'Menu', directions: 'Itinéraire', doc: 'Détails du sentier (DOC)', newTab: '(s’ouvre dans un nouvel onglet)' },
     tags: {
       lake: 'Lac', outdoors: 'Plein air', rainyDay: 'Jour de pluie', dinner: 'Dîner', takeOut: 'À emporter', cafe: 'Café',
@@ -118,6 +118,15 @@ export const fr: PartialStrings = {
         'sortir les poubelles si vous avez le temps',
         'vérifier que vous n’oubliez rien',
       ],
+    },
+    lake: {
+      eyebrow: 'Le lac',
+      heading: 'Accéder au lac',
+      intro: 'Il y a deux accès principaux au lac : Scott’s Beach et l’Esplanade. Notre chemin est le plus proche de la maison : l’accès à la plage de Lakeview Terrace.',
+      mapLabel: 'Carte des chemins vers le lac : The Nest, l’accès à la plage de Lakeview Terrace, Scott’s Beach et l’Esplanade',
+      alley: { short: 'Accès à la plage', body: 'Le chemin le plus rapide à pied depuis la maison pour aller à la plage est l’accès à la plage de Lakeview Terrace. Un court sentier de gravier qui descend vers le lac.' },
+      scotts: { body: 'Au bout de Scotts Beach Road, à l’ouest de l’accès à la plage. Il y a un parking, des toilettes et un barbecue.' },
+      esplanade: { body: 'Sur Hawea Esplanade Road, à l’est de l’accès à la plage. Il y a un parking, des toilettes et un barbecue.' },
     },
     highlights: {
       eyebrow: 'À faire',
@@ -166,8 +175,22 @@ export const fr: PartialStrings = {
       heading: 'VTT',
       crossCountry: 'Cross-country',
       enduro: 'Enduro et descente',
+      places: {
+        sticky: { body: 'Des sentiers de VTT dans la forêt près de Wānaka.' },
+        kirimoko: { body: 'Des sentiers sur le versant au-dessus de Wānaka.' },
+        glendhu: { body: 'Un bike park près de Glendhu Bay, au bord du lac Wānaka.' },
+        cardronabike: { body: 'Un bike park de descente à Cardrona, ouvert en été.' },
+      },
     },
-    skiing: { eyebrow: 'Hiver', heading: 'Stations de ski' },
+    skiing: {
+      eyebrow: 'Hiver',
+      heading: 'Stations de ski',
+      places: {
+        cardrona: { body: 'Une station de ski conviviale dans la Cardrona Valley, avec des pistes des débutants aux experts.' },
+        treblecone: { body: 'Connue pour son terrain raide et exigeant et sa vue sur le lac Wānaka. Idéale pour les skieurs et snowboardeurs expérimentés.' },
+        snowfarm: { body: 'Un domaine de ski de fond (nordique) dans la Pisa Range, accessible par Cardrona Valley Road.' },
+      },
+    },
     emergency: {
       eyebrow: 'Au cas où',
       heading: 'En cas d’urgence',

@@ -76,7 +76,7 @@ export const id: PartialStrings = {
     intro:
       'Semua yang Anda perlukan selama menginap, ditambah tempat makan, tempat wisata, jalur pendakian, dan jalur sepeda favorit kami di sekitar Hāwea dan Wānaka.',
     jumpLabel: 'Di halaman ini',
-    jump: { house: 'Rumah', highlights: 'Sorotan', eat: 'Makan', shops: 'Toko', hikes: 'Pendakian', biking: 'Bersepeda', skiing: 'Ski', emergency: 'Darurat' },
+    jump: { house: 'Rumah', lake: 'Danau', highlights: 'Sorotan', eat: 'Makan', shops: 'Toko', hikes: 'Pendakian', biking: 'Bersepeda', skiing: 'Ski', emergency: 'Darurat' },
     links: { website: 'Situs web', menu: 'Menu', directions: 'Petunjuk arah', doc: 'Detail jalur (DOC)', newTab: '(dibuka di tab baru)' },
     tags: {
       lake: 'Danau', outdoors: 'Alam terbuka', rainyDay: 'Hari hujan', dinner: 'Makan malam', takeOut: 'Bawa pulang', cafe: 'Kafe',
@@ -118,6 +118,15 @@ export const id: PartialStrings = {
         'Membuang sampah jika sempat',
         'Memeriksa kembali barang pribadi Anda',
       ],
+    },
+    lake: {
+      eyebrow: 'Danau',
+      heading: 'Cara menuju danau',
+      intro: 'Ada dua jalur utama menuju danau: Scott’s Beach dan Esplanade. Jalur kami sendiri adalah yang paling dekat dengan rumah, yaitu akses pantai Lakeview Terrace.',
+      mapLabel: 'Peta jalur menuju danau: The Nest, akses pantai Lakeview Terrace, Scott’s Beach, dan Esplanade',
+      alley: { short: 'Akses pantai', body: 'Cara tercepat berjalan kaki dari rumah kami ke pantai adalah lewat akses pantai Lakeview Terrace. Jalan setapak kerikil pendek menuju danau.' },
+      scotts: { body: 'Di ujung Scotts Beach Road, di sebelah barat akses pantai. Tersedia tempat parkir, toilet, dan area barbekyu.' },
+      esplanade: { body: 'Di Hawea Esplanade Road, di sebelah timur akses pantai. Tersedia tempat parkir, toilet, dan area barbekyu.' },
     },
     highlights: {
       eyebrow: 'Hal yang bisa dilakukan',
@@ -166,8 +175,22 @@ export const id: PartialStrings = {
       heading: 'Bersepeda gunung',
       crossCountry: 'Lintas alam',
       enduro: 'Enduro dan downhill',
+      places: {
+        sticky: { body: 'Jalur sepeda gunung melalui hutan di dekat Wānaka.' },
+        kirimoko: { body: 'Jalur di lereng bukit di atas Wānaka.' },
+        glendhu: { body: 'Taman sepeda dekat Glendhu Bay, di tepi Lake Wānaka.' },
+        cardronabike: { body: 'Taman sepeda downhill di Cardrona, buka pada musim panas.' },
+      },
     },
-    skiing: { eyebrow: 'Musim dingin', heading: 'Area ski' },
+    skiing: {
+      eyebrow: 'Musim dingin',
+      heading: 'Area ski',
+      places: {
+        cardrona: { body: 'Area ski yang ramah di Cardrona Valley, dengan lintasan untuk pemula hingga ahli.' },
+        treblecone: { body: 'Terkenal dengan medan yang curam dan menantang serta pemandangan ke Lake Wānaka. Paling cocok untuk pemain ski dan snowboard yang berpengalaman.' },
+        snowfarm: { body: 'Area ski lintas alam (Nordik) di Pisa Range, di Cardrona Valley Road.' },
+      },
+    },
     emergency: {
       eyebrow: 'Untuk berjaga-jaga',
       heading: 'Dalam keadaan darurat',

@@ -82,7 +82,7 @@ export const en = {
     intro:
       'Everything you need for your stay, plus our favourite places to eat, explore, hike and ride around Hāwea and Wānaka.',
     jumpLabel: 'On this page',
-    jump: { house: 'House', highlights: 'Highlights', eat: 'Eat', shops: 'Shops', hikes: 'Hikes', biking: 'Biking', skiing: 'Skiing', emergency: 'Emergency' },
+    jump: { house: 'House', lake: 'Lake', highlights: 'Highlights', eat: 'Eat', shops: 'Shops', hikes: 'Hikes', biking: 'Biking', skiing: 'Skiing', emergency: 'Emergency' },
     links: { website: 'Website', menu: 'Menu', directions: 'Directions', doc: 'DOC trail details', newTab: '(opens in a new tab)' },
     tags: {
       lake: 'Lake', outdoors: 'Outdoors', rainyDay: 'Rainy day', dinner: 'Dinner', takeOut: 'Take out', cafe: 'Café',
@@ -124,6 +124,15 @@ export const en = {
         'Take out the rubbish if you have time',
         'Double-check for personal belongings',
       ],
+    },
+    lake: {
+      eyebrow: 'The lake',
+      heading: 'Getting to the lake',
+      intro: 'There are two main ways to reach the lake: Scott’s Beach and the Esplanade. Our own way is the closest to the house, the Lakeview Terrace beach access.',
+      mapLabel: 'Map of the ways to the lake: The Nest, the Lakeview Terrace beach access, Scott’s Beach and the Esplanade',
+      alley: { short: 'Beach access', body: 'The quickest way to the beach from our house, on foot, is via the Lakeview Terrace beach access. It’s a short gravel path down towards the lake.' },
+      scotts: { body: 'At the end of Scotts Beach Road, to the west of the beach access. There’s parking, toilets and a BBQ.' },
+      esplanade: { body: 'On Hawea Esplanade Road, to the east of the beach access. There’s parking, toilets and a BBQ.' },
     },
     highlights: {
       eyebrow: 'Things to do',
@@ -172,8 +181,22 @@ export const en = {
       heading: 'Mountain biking',
       crossCountry: 'Cross-country',
       enduro: 'Enduro and downhill',
+      places: {
+        sticky: { body: 'Mountain bike trails through the forest near Wānaka.' },
+        kirimoko: { body: 'Trails on the hillside above Wānaka.' },
+        glendhu: { body: 'A bike park near Glendhu Bay, on the shore of Lake Wānaka.' },
+        cardronabike: { body: 'A downhill bike park at Cardrona, open in summer.' },
+      },
     },
-    skiing: { eyebrow: 'Winter', heading: 'Ski fields' },
+    skiing: {
+      eyebrow: 'Winter',
+      heading: 'Ski fields',
+      places: {
+        cardrona: { body: 'A friendly ski area in the Cardrona Valley, with runs for beginners through to experts.' },
+        treblecone: { body: 'Known for its steep, challenging terrain and views over Lake Wānaka. Best for confident skiers and snowboarders.' },
+        snowfarm: { body: 'A cross-country (Nordic) ski area in the Pisa Range, off the Cardrona Valley Road.' },
+      },
+    },
     emergency: {
       eyebrow: 'Just in case',
       heading: 'In an emergency',

@@ -6,6 +6,7 @@ import Icon from '../components/Icon.astro';
 import { useStrings } from '../i18n/ui';
 import { localePath, type Locale } from '../i18n/config';
 import { hosts, medicalCentre } from '../data/contact';
+import { lakeAccess, lakeDirections } from '../data/lake-access';
 import {
   highlights, eateriesHawea, eateriesWanaka, hikesHawea, hikesWanaka, bikeCrossCountry, bikeEnduro, skiFields,
   directionsUrl, type Place, type TagKey,
@@ -100,6 +101,26 @@ const metaFor = (p: Place, text: PlaceText) => [...(p.address ? [p.address] : []
       </div>
     </GuideSection>
 
+    <GuideSection id="lake" eyebrow={t.lake.eyebrow} heading={t.lake.heading}>
+      <p class="lake-intro">{t.lake.intro}</p>
+      <div class="nest-map lake-map" id="lake-map" data-alley-label={t.lake.alley.short} role="region" aria-label={t.lake.mapLabel}></div>
+      <ul class="lake-ways">
+        {[
+          { key: 'alley', name: lakeAccess.alley.name, body: t.lake.alley.body, href: lakeDirections.alley, ours: true },
+          { key: 'scotts', name: lakeAccess.scotts.name, body: t.lake.scotts.body, href: lakeDirections.scotts },
+          { key: 'esplanade', name: lakeAccess.esplanade.name, body: t.lake.esplanade.body, href: lakeDirections.esplanade },
+        ].map((w) => (
+          <li class="nest-card">
+            <h3 class="heading-3">{w.name}</h3>
+            <p>{w.body}</p>
+            <a class="trail-link" href={w.href} target="_blank" rel="noopener">
+              {t.links.directions}<span class="nest-sr-only"> {t.links.newTab}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </GuideSection>
+
     <GuideSection id="highlights" eyebrow={t.highlights.eyebrow} heading={t.highlights.heading}>
       <div class="grid">
         {highlights.map((p) => {
@@ -171,7 +192,10 @@ const metaFor = (p: Place, text: PlaceText) => [...(p.address ? [p.address] : []
       <h3 class="heading-2 group">{t.biking.crossCountry}</h3>
       <ul class="trails">{bikeCrossCountry.map((n) => <li class="nest-card"><span class="nest-tag nest-tag-bike">{t.tags.crossCountry}</span><p>{n}</p></li>)}</ul>
       <h3 class="heading-2 group">{t.biking.enduro}</h3>
-      <ul class="trails">{bikeEnduro.map((n) => <li class="nest-card"><span class="nest-tag nest-tag-bike">{t.tags.enduro}</span><p>{n}</p></li>)}</ul>
+      <ul class="trails">{bikeEnduro.map((n) => {
+        const body = (t.biking.places as Record<string, { body?: string }> | undefined)?.[n.id]?.body;
+        return <li class="nest-card"><span class="nest-tag nest-tag-bike">{t.tags.enduro}</span><p>{n.name}</p>{body && <p class="desc">{body}</p>}</li>;
+      })}</ul>
     </GuideSection>
 
     <GuideSection id="skiing" eyebrow={t.skiing.eyebrow} heading={t.skiing.heading}>
@@ -199,6 +223,10 @@ const metaFor = (p: Place, text: PlaceText) => [...(p.address ? [p.address] : []
     </GuideSection>
   </main>
 </BaseLayout>
+
+<script>
+  import '../scripts/map/lake-access';
+</script>
 
 <style>
   .intro {
@@ -343,6 +371,41 @@ const metaFor = (p: Place, text: PlaceText) => [...(p.address ? [p.address] : []
     align-items: flex-start;
     gap: var(--space-2);
   }
+  .lake-intro {
+    margin: 0;
+    max-width: 68ch;
+  }
+  .lake-map {
+    aspect-ratio: 4 / 3;
+    min-height: 280px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    z-index: 0;
+  }
+  @media (min-width: 700px) {
+    .lake-map {
+      aspect-ratio: 2 / 1;
+    }
+  }
+  .lake-ways {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-4);
+  }
+  @media (min-width: 700px) {
+    .lake-ways {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  .lake-ways h3 {
+    margin: 0 0 var(--space-2);
+  }
+  .lake-ways p {
+    margin: 0;
+  }
   .trail-link {
     display: inline-flex;
     align-items: center;
@@ -359,6 +422,9 @@ const metaFor = (p: Place, text: PlaceText) => [...(p.address ? [p.address] : []
   .trails p {
     margin: 0;
     font-weight: 600;
+  }
+  .trails .desc {
+    font-weight: 400;
   }
   .emergency {
     background: var(--mist);

@@ -76,7 +76,7 @@ export const ja: PartialStrings = {
     intro:
       'ご滞在に必要な情報と、Hāwea と Wānaka 周辺のおすすめの食事、観光、ハイキング、サイクリングスポットをご紹介します。',
     jumpLabel: 'このページの内容',
-    jump: { house: '家のこと', highlights: 'おすすめ', eat: '食事', shops: '買い物', hikes: 'ハイキング', biking: '自転車', skiing: 'スキー', emergency: '緊急時' },
+    jump: { house: '家のこと', lake: '湖', highlights: 'おすすめ', eat: '食事', shops: '買い物', hikes: 'ハイキング', biking: '自転車', skiing: 'スキー', emergency: '緊急時' },
     links: { website: 'ウェブサイト', menu: 'メニュー', directions: '行き方', doc: 'DOCのコース詳細', newTab: '（新しいタブで開きます）' },
     tags: {
       lake: '湖', outdoors: 'アウトドア', rainyDay: '雨の日', dinner: 'ディナー', takeOut: 'テイクアウト', cafe: 'カフェ',
@@ -118,6 +118,15 @@ export const ja: PartialStrings = {
         '時間があればごみを出す',
         '忘れ物がないか、もう一度確認する',
       ],
+    },
+    lake: {
+      eyebrow: '湖',
+      heading: '湖への行き方',
+      intro: '湖へ行く主な道は、Scott’s Beach と Esplanade の2つです。私たちがよく使うのは、家からいちばん近い Lakeview Terrace のビーチへの入口です。',
+      mapLabel: '湖への道の地図：The Nest、Lakeview Terrace のビーチへの入口、Scott’s Beach、Esplanade',
+      alley: { short: 'ビーチへの入口', body: '家から歩いてビーチへ行く最短ルートは、Lakeview Terrace のビーチへの入口です。湖に向かって下る短い砂利道です。' },
+      scotts: { body: 'Scotts Beach Road の突き当たり、ビーチへの入口の西側です。駐車場、トイレ、バーベキュー設備があります。' },
+      esplanade: { body: 'Hawea Esplanade Road 沿い、ビーチへの入口の東側です。駐車場、トイレ、バーベキュー設備があります。' },
     },
     highlights: {
       eyebrow: '楽しみ方',
@@ -166,8 +175,22 @@ export const ja: PartialStrings = {
       heading: 'マウンテンバイク',
       crossCountry: 'クロスカントリー',
       enduro: 'エンデューロとダウンヒル',
+      places: {
+        sticky: { body: 'Wānaka 近くの森の中を走るマウンテンバイクのトレイルです。' },
+        kirimoko: { body: 'Wānaka の上の丘陵にあるトレイルです。' },
+        glendhu: { body: 'Lake Wānaka の湖畔、Glendhu Bay の近くにあるバイクパークです。' },
+        cardronabike: { body: 'Cardrona にあるダウンヒルのバイクパークで、夏に営業しています。' },
+      },
     },
-    skiing: { eyebrow: '冬', heading: 'スキー場' },
+    skiing: {
+      eyebrow: '冬',
+      heading: 'スキー場',
+      places: {
+        cardrona: { body: 'Cardrona Valley にある、初心者から上級者まで滑れる親しみやすいスキー場です。' },
+        treblecone: { body: '急斜面で難易度の高いコースと、Lake Wānaka を望む景色で知られています。滑りに自信のあるスキーヤーやスノーボーダー向けです。' },
+        snowfarm: { body: 'Pisa Range にあるクロスカントリー（ノルディック）スキー場で、Cardrona Valley Road から行けます。' },
+      },
+    },
     emergency: {
       eyebrow: 'もしものときに',
       heading: '緊急時',

@@ -76,7 +76,7 @@ export const ko: PartialStrings = {
     intro:
       '숙박에 필요한 모든 정보와, Hāwea와 Wānaka 주변에서 저희가 좋아하는 식당, 명소, 하이킹, 자전거 코스를 소개합니다.',
     jumpLabel: '이 페이지의 내용',
-    jump: { house: '집', highlights: '추천', eat: '식당', shops: '쇼핑', hikes: '하이킹', biking: '자전거', skiing: '스키', emergency: '긴급 상황' },
+    jump: { house: '집', lake: '호수', highlights: '추천', eat: '식당', shops: '쇼핑', hikes: '하이킹', biking: '자전거', skiing: '스키', emergency: '긴급 상황' },
     links: { website: '웹사이트', menu: '메뉴', directions: '길찾기', doc: 'DOC 트레일 안내', newTab: '(새 탭에서 열림)' },
     tags: {
       lake: '호수', outdoors: '야외', rainyDay: '비 오는 날', dinner: '저녁', takeOut: '포장', cafe: '카페',
@@ -118,6 +118,15 @@ export const ko: PartialStrings = {
         '시간이 되면 쓰레기 내놓기',
         '개인 물건을 두고 가지 않았는지 다시 확인하기',
       ],
+    },
+    lake: {
+      eyebrow: '호수',
+      heading: '호수로 가는 길',
+      intro: '호수로 가는 주요 길은 Scott’s Beach와 Esplanade 두 곳입니다. 저희가 이용하는 길은 집에서 가장 가까운 Lakeview Terrace의 해변 진입로입니다.',
+      mapLabel: '호수로 가는 길 지도: The Nest, Lakeview Terrace 해변 진입로, Scott’s Beach, Esplanade',
+      alley: { short: '해변 진입로', body: '저희 집에서 걸어서 해변까지 가장 빠른 길은 Lakeview Terrace 해변 진입로입니다. 호수 쪽으로 내려가는 짧은 자갈길입니다.' },
+      scotts: { body: 'Scotts Beach Road 끝에 있으며, 해변 진입로의 서쪽입니다. 주차장, 화장실, 바비큐 시설이 있습니다.' },
+      esplanade: { body: 'Hawea Esplanade Road에 있으며, 해변 진입로의 동쪽입니다. 주차장, 화장실, 바비큐 시설이 있습니다.' },
     },
     highlights: {
       eyebrow: '즐길 거리',
@@ -166,8 +175,22 @@ export const ko: PartialStrings = {
       heading: '산악자전거',
       crossCountry: '크로스컨트리',
       enduro: '엔듀로와 다운힐',
+      places: {
+        sticky: { body: 'Wānaka 근처 숲을 지나는 마운틴 바이크 트레일입니다.' },
+        kirimoko: { body: 'Wānaka 위쪽 언덕에 있는 트레일입니다.' },
+        glendhu: { body: 'Lake Wānaka 호숫가, Glendhu Bay 근처에 있는 바이크 파크입니다.' },
+        cardronabike: { body: 'Cardrona에 있는 다운힐 바이크 파크로, 여름에 운영합니다.' },
+      },
     },
-    skiing: { eyebrow: '겨울', heading: '스키장' },
+    skiing: {
+      eyebrow: '겨울',
+      heading: '스키장',
+      places: {
+        cardrona: { body: 'Cardrona Valley에 있는 편안한 분위기의 스키장으로, 초보자부터 전문가까지 즐길 수 있는 슬로프가 있습니다.' },
+        treblecone: { body: '가파르고 도전적인 지형과 Lake Wānaka가 내려다보이는 경치로 유명합니다. 실력에 자신 있는 스키어와 스노보더에게 적합합니다.' },
+        snowfarm: { body: 'Pisa Range에 있는 크로스컨트리(노르딕) 스키장으로, Cardrona Valley Road에서 이어집니다.' },
+      },
+    },
     emergency: {
       eyebrow: '만일을 위해',
       heading: '긴급 상황',

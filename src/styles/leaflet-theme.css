@@ -46,3 +46,31 @@
 .nest-map .leaflet-control-attribution a {
   color: var(--lake);
 }
+
+/* The guide's lake-access map: the routes and their labels. */
+.nest-map .lake-route {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.nest-map .lake-route-alley {
+  stroke: var(--lake);
+}
+.nest-map .lake-route-road {
+  stroke: var(--slate);
+  stroke-opacity: 0.55;
+}
+.nest-map .lake-label {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: none;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  padding: 2px 8px;
+}
+.nest-map .lake-label::before {
+  display: none;
+}
