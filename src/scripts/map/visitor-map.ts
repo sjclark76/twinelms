@@ -118,7 +118,11 @@ export function createVisitorMap(el: HTMLElement, config: MapViewConfig, { previ
   function fit() {
     updateMinZoom();
     const points = [homeLatLng, ...[...towns.values()].map((v) => L.latLng(v.town.lat, v.town.lng))];
-    if (points.length > 1) map.fitBounds(L.latLngBounds(points), { padding: preview ? [24, 24] : [40, 40], maxZoom: preview ? 3 : 4 });
+    if (points.length > 1) map.fitBounds(L.latLngBounds(points), {
+        // The small map keeps pins clear of the stat pill (top) and the credit (bottom).
+        ...(preview ? { paddingTopLeft: L.point(24, 72), paddingBottomRight: L.point(24, 32) } : { padding: [40, 40] as [number, number] }),
+        maxZoom: preview ? 3 : 4,
+      });
     else map.setView([10, 60], worldZoom());
   }
 

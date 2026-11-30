@@ -353,11 +353,15 @@ const schema = {
   .mini {
     position: relative;
     flex: 1 1 100%;
+    /* Without this the map's minimum height (through its aspect ratio) makes it 500px wide on a phone. */
+    min-width: 0;
   }
   .mini-map {
     /* Tall enough that the pins from Europe down to New Zealand fit at the widest zoom-out. */
     aspect-ratio: 5 / 2;
-    min-height: 200px;
+    min-height: 240px;
+    width: 100%;
+    max-width: 100%;
     z-index: 0;
   }
   .mini-stat {
