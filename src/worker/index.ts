@@ -48,7 +48,11 @@ async function listTowns(env: Env): Promise<Response> {
     'SELECT name, country, country_code AS countryCode, lat, lng, visits FROM towns ORDER BY visits DESC, name',
   ).all();
   const visits = results.reduce((sum, t) => sum + Number(t.visits), 0);
-  return json({ towns: results, totals: { towns: results.length, visits } }, 200, { 'cache-control': 'public, max-age=60' });
+  // The three towns most recently added or visited again: just the place, never when.
+  const { results: recent } = await env.DB.prepare(
+    'SELECT name, country, country_code AS countryCode FROM towns ORDER BY updated_at DESC, id DESC LIMIT 3',
+  ).all();
+  return json({ towns: results, recent, totals: { towns: results.length, visits } }, 200, { 'cache-control': 'public, max-age=60' });
 }
 
 async function addTown(request: Request, env: Env): Promise<Response> {

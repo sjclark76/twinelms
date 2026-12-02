@@ -328,6 +328,7 @@ export const zh: PartialStrings = {
     legendHome: 'The Nest, Lake Hāwea',
     legendVisits: '图钉越大，到访次数越多',
     listToggle: '查看城镇列表',
+    recentHeading: '最近添加的家乡',
     loadError: '地图暂时无法加载城镇，请稍后再试。',
     noscript: '地图需要 JavaScript 才能显示图钉和添加您的家乡。',
     formHeading: '您的家乡在哪里？',

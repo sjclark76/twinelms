@@ -9,6 +9,8 @@ export interface VisitorMap {
   upsert(town: Town): L.Marker;
   /** Refresh the stat line and the town list from the pins. */
   render(): void;
+  /** Put a town at the top of the "most recent" list. */
+  addRecent(town: Town): void;
   /** Move to a pin (instantly when the guest prefers less motion) and open its popup. */
   show(marker: L.Marker): void;
 }
@@ -23,6 +25,20 @@ export function createVisitorMap(el: HTMLElement, config: MapViewConfig, { previ
   const statEl = document.querySelector<HTMLElement>('[data-stat]');
   const listWrap = document.querySelector<HTMLDetailsElement>('[data-town-list]');
   const listEl = document.querySelector<HTMLUListElement>('[data-towns]');
+  // The "most recent home towns" list under the map (the map page only).
+  const recentWrap = document.querySelector<HTMLElement>('[data-recent]');
+  const recentEl = document.querySelector<HTMLUListElement>('[data-recent-list]');
+  type Place = Pick<Town, 'name' | 'country' | 'countryCode'>;
+  let recent: Place[] = [];
+  const renderRecent = () => {
+    if (!recentWrap || !recentEl) return;
+    recentWrap.hidden = recent.length === 0;
+    recentEl.replaceChildren(...recent.map((t) => Object.assign(document.createElement('li'), { textContent: `${t.name}, ${t.country}` })));
+  };
+  const addRecent = (town: Place) => {
+    recent = [town, ...recent.filter((t) => !(t.name === town.name && t.countryCode === town.countryCode))].slice(0, 3);
+    renderRecent();
+  };
 
   // One copy of the world, never repeated: it can't be panned past its edges or zoomed out beyond filling the width.
   const WORLD = L.latLngBounds([-85, -180], [85, 180]);
@@ -138,8 +154,10 @@ export function createVisitorMap(el: HTMLElement, config: MapViewConfig, { previ
     try {
       const res = await fetch('/api/towns');
       if (!res.ok) throw new Error(String(res.status));
-      const data: { towns: Town[] } = await res.json();
+      const data: { towns: Town[]; recent?: Pick<Town, 'name' | 'country' | 'countryCode'>[] } = await res.json();
       data.towns.forEach(upsert);
+      recent = data.recent ?? [];
+      renderRecent();
     } catch {
       const notice = document.querySelector<HTMLElement>('[data-load-error]');
       if (notice) notice.hidden = false;
@@ -148,5 +166,5 @@ export function createVisitorMap(el: HTMLElement, config: MapViewConfig, { previ
     fit();
   })();
 
-  return { upsert, render, show };
+  return { upsert, render, addRecent, show };
 }

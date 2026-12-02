@@ -37,6 +37,10 @@ const config: MapConfig = {
       </div>
       <noscript><p class="notice">{t.noscript}</p></noscript>
       <p class="notice" data-load-error hidden>{t.loadError}</p>
+      <div class="recent" data-recent hidden>
+        <h2 class="recent-heading">{t.recentHeading}</h2>
+        <ul data-recent-list></ul>
+      </div>
       <div class="legend">
         <span><span class="dot dot-guest" aria-hidden="true"></span>{t.legendGuests}</span>
         <span><span class="dot dot-home" aria-hidden="true"></span>{t.legendHome}</span>
@@ -123,6 +127,28 @@ const config: MapConfig = {
   .notice {
     margin: var(--space-2) 0 0;
     color: var(--slate);
+  }
+  .recent {
+    padding-top: var(--space-4);
+  }
+  .recent-heading {
+    margin: 0 0 var(--space-2);
+    font: 600 16px/24px var(--font-sans);
+  }
+  .recent ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+  .recent :global(li) {
+    background: var(--lake-tint);
+    border-radius: var(--radius-pill);
+    padding: 6px 14px;
+    font-size: 15px;
+    line-height: 24px;
   }
   .legend {
     display: flex;

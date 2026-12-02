@@ -13,3 +13,7 @@ Pins show popularity by size and number, never colour alone: a town's pin grows 
 ## Lake access map (guide page)
 
 The guide's "Getting to the lake" section reuses the map styling (`.nest-map`, `src/styles/leaflet-theme.css`) for a small street-level map: The Nest (clay pin), Scott's Beach (tussock pin), the beach access (a solid `lake` line) and the Esplanade (a softer `slate` line), each with a white label. Coordinates live in `src/data/lake-access.ts`; the script is `src/scripts/map/lake-access.ts` and only loads Leaflet when the map nears the screen. Three cards below the map give each way in words, with a Directions link, so the map is never the only source.
+
+## Most recent home towns (map page)
+
+Under the map, three pill-shaped chips (`lake-tint`, ink text) name the towns most recently added or visited again, newest first. The API returns just the place (`recent` in `GET /api/towns`), never a time, and the list updates straight away when a guest adds a town.

@@ -371,6 +371,7 @@ export const nl: PartialStrings = {
     legendHome: 'The Nest, Lake Hāwea',
     legendVisits: 'Grotere spelden betekenen meer bezoeken',
     listToggle: 'Bekijk de lijst met plaatsen',
+    recentHeading: 'Meest recente woonplaatsen',
     loadError: 'De kaart kon de plaatsen nu niet laden. Probeer het later opnieuw.',
     noscript: 'De kaart heeft JavaScript nodig om de spelden te tonen en je plaats toe te voegen.',
     formHeading: 'Waar ben jij thuis?',

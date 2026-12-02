@@ -374,6 +374,7 @@ export const fr: PartialStrings = {
     legendHome: 'The Nest, Lake Hāwea',
     legendVisits: 'Plus l’épingle est grande, plus il y a de visites',
     listToggle: 'Voir la liste des villes',
+    recentHeading: 'Dernières villes d’origine',
     loadError: 'La carte n’a pas pu charger les villes pour le moment. Veuillez réessayer plus tard.',
     noscript: 'La carte a besoin de JavaScript pour afficher les épingles et ajouter votre ville.',
     formHeading: 'D’où venez-vous ?',
