@@ -374,6 +374,7 @@ export const it: PartialStrings = {
     legendHome: 'The Nest, Lake Hāwea',
     legendVisits: 'Più la spilla è grande, più visite ci sono state',
     listToggle: 'Vedi l’elenco delle città',
+    recentHeading: 'Ultime città di provenienza',
     loadError: 'In questo momento la mappa non riesce a caricare le città. Riprovate più tardi.',
     noscript: 'La mappa richiede JavaScript per mostrare le spille e aggiungere la vostra città.',
     formHeading: 'Da dove venite?',

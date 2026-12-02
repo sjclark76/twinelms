@@ -53,6 +53,7 @@ form.addEventListener('submit', async (event) => {
       const added = data.town as Town;
       map.show(map.upsert(added));
       map.render();
+      map.addRecent(added);
       townInput.value = '';
       search.reset();
       say('success', s.success.replace('{town}', townLabel(added)));

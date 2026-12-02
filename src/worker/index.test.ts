@@ -69,7 +69,17 @@ describe('GET /api/towns', () => {
   it('starts empty', async () => {
     const res = await call('/api/towns');
     expect(res.status).toBe(200);
-    expect(await res.json()).toEqual({ towns: [], totals: { towns: 0, visits: 0 } });
+    expect(await res.json()).toEqual({ towns: [], recent: [], totals: { towns: 0, visits: 0 } });
+  });
+
+  it('lists the latest towns first, with the place only', async () => {
+    await post({ place: 'G2179537', token: 'ok' });
+    await post({ town: 'Dunedin', token: 'ok' });
+    const body = (await (await call('/api/towns')).json()) as { recent: unknown[] };
+    expect(body.recent).toEqual([
+      { name: 'Dunedin', country: 'New Zealand', countryCode: 'NZ' },
+      { name: 'Wellington', country: 'New Zealand', countryCode: 'NZ' },
+    ]);
   });
 });
 

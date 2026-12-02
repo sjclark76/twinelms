@@ -336,6 +336,7 @@ export const id: PartialStrings = {
     legendHome: 'The Nest, Lake Hāwea',
     legendVisits: 'Pin yang lebih besar berarti lebih banyak kunjungan',
     listToggle: 'Lihat daftar kota',
+    recentHeading: 'Kota asal terbaru',
     loadError: 'Peta tidak dapat memuat kota saat ini. Silakan coba lagi nanti.',
     noscript: 'Peta memerlukan JavaScript untuk menampilkan pin dan menambahkan kota Anda.',
     formHeading: 'Di mana rumah Anda?',

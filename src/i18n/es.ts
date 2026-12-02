@@ -374,6 +374,7 @@ export const es: PartialStrings = {
     legendHome: 'The Nest, Lake Hāwea',
     legendVisits: 'Cuanto más grande la chincheta, más visitas',
     listToggle: 'Ver la lista de ciudades',
+    recentHeading: 'Últimas ciudades de origen',
     loadError: 'El mapa no ha podido cargar las ciudades en este momento. Inténtelo de nuevo más tarde.',
     noscript: 'El mapa necesita JavaScript para mostrar las chinchetas y añadir su ciudad.',
     formHeading: '¿De dónde es usted?',
