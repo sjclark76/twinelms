@@ -16,4 +16,4 @@ The guide's "Getting to the lake" section reuses the map styling (`.nest-map`, `
 
 ## Most recent home towns (map page)
 
-Under the map, three pill-shaped chips (`lake-tint`, ink text) name the towns most recently added or visited again, newest first. The API returns just the place (`recent` in `GET /api/towns`), never a time, and the list updates straight away when a guest adds a town.
+Under the map, three pill-shaped chips (`lake-tint`, ink text) name the towns most recently added or visited again, newest first. The API returns just the place (`recent` in `GET /api/towns`), never a time, and the list updates straight away when a guest adds a town. The home page's "Where's home for you?" card shows the same list (white chips) under its small map.
